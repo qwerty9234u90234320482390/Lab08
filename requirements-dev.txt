@@ -1,0 +1,3 @@
+mypy
+pytest
+reportlab  # лише для перебудови звіту: python report/build_report.py
